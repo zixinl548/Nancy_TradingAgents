@@ -71,7 +71,7 @@ flow, not a trading strategy.
 
 ```
 cd simulator
-pip install pandas numpy yfinance matplotlib
+pip install -r ../requirements.txt
 python main.py              # backtest, logs and summary table
 python plot_baselines.py    # agent chain vs. baselines on AAPL
 ```
